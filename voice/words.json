@@ -1,0 +1,1062 @@
+[
+ {
+  "word": "One",
+  "start": 0.0,
+  "end": 0.17
+ },
+ {
+  "word": "broken",
+  "start": 0.21,
+  "end": 0.507
+ },
+ {
+  "word": "porthole",
+  "start": 0.547,
+  "end": 0.929
+ },
+ {
+  "word": "helped",
+  "start": 0.969,
+  "end": 1.266
+ },
+ {
+  "word": "sink",
+  "start": 1.306,
+  "end": 1.518
+ },
+ {
+  "word": "the",
+  "start": 1.558,
+  "end": 1.727
+ },
+ {
+  "word": "world's",
+  "start": 1.767,
+  "end": 2.107
+ },
+ {
+  "word": "largest",
+  "start": 2.147,
+  "end": 2.486
+ },
+ {
+  "word": "drilling",
+  "start": 2.526,
+  "end": 2.908
+ },
+ {
+  "word": "rig,",
+  "start": 2.948,
+  "end": 3.16
+ },
+ {
+  "word": "and",
+  "start": 3.2,
+  "end": 3.37
+ },
+ {
+  "word": "all",
+  "start": 3.41,
+  "end": 3.58
+ },
+ {
+  "word": "eighty-four",
+  "start": 3.62,
+  "end": 4.129
+ },
+ {
+  "word": "aboard",
+  "start": 4.169,
+  "end": 4.466
+ },
+ {
+  "word": "were",
+  "start": 4.506,
+  "end": 4.718
+ },
+ {
+  "word": "lost.",
+  "start": 4.758,
+  "end": 5.013
+ },
+ {
+  "word": "In",
+  "start": 5.013,
+  "end": 5.133
+ },
+ {
+  "word": "February",
+  "start": 5.173,
+  "end": 5.533
+ },
+ {
+  "word": "nineteen",
+  "start": 5.573,
+  "end": 5.933
+ },
+ {
+  "word": "eighty-two,",
+  "start": 5.973,
+  "end": 6.453
+ },
+ {
+  "word": "Ocean",
+  "start": 6.493,
+  "end": 6.734
+ },
+ {
+  "word": "Ranger",
+  "start": 6.774,
+  "end": 7.054
+ },
+ {
+  "word": "stood",
+  "start": 7.094,
+  "end": 7.334
+ },
+ {
+  "word": "on",
+  "start": 7.374,
+  "end": 7.494
+ },
+ {
+  "word": "two",
+  "start": 7.534,
+  "end": 7.694
+ },
+ {
+  "word": "pontoons",
+  "start": 7.734,
+  "end": 8.094
+ },
+ {
+  "word": "in",
+  "start": 8.134,
+  "end": 8.254
+ },
+ {
+  "word": "the",
+  "start": 8.294,
+  "end": 8.454
+ },
+ {
+  "word": "Grand",
+  "start": 8.494,
+  "end": 8.734
+ },
+ {
+  "word": "Banks,",
+  "start": 8.774,
+  "end": 9.055
+ },
+ {
+  "word": "far",
+  "start": 9.095,
+  "end": 9.255
+ },
+ {
+  "word": "east",
+  "start": 9.295,
+  "end": 9.495
+ },
+ {
+  "word": "of",
+  "start": 9.535,
+  "end": 9.655
+ },
+ {
+  "word": "Saint",
+  "start": 9.695,
+  "end": 9.935
+ },
+ {
+  "word": "John's,",
+  "start": 9.975,
+  "end": 10.295
+ },
+ {
+  "word": "Newfoundland.",
+  "start": 10.335,
+  "end": 10.896
+ },
+ {
+  "word": "Eight",
+  "start": 10.896,
+  "end": 11.133
+ },
+ {
+  "word": "columns",
+  "start": 11.173,
+  "end": 11.489
+ },
+ {
+  "word": "held",
+  "start": 11.529,
+  "end": 11.727
+ },
+ {
+  "word": "its",
+  "start": 11.767,
+  "end": 11.925
+ },
+ {
+  "word": "deck",
+  "start": 11.965,
+  "end": 12.163
+ },
+ {
+  "word": "above",
+  "start": 12.203,
+  "end": 12.441
+ },
+ {
+  "word": "the",
+  "start": 12.481,
+  "end": 12.639
+ },
+ {
+  "word": "sea,",
+  "start": 12.679,
+  "end": 12.877
+ },
+ {
+  "word": "while",
+  "start": 12.917,
+  "end": 13.154
+ },
+ {
+  "word": "ballast",
+  "start": 13.194,
+  "end": 13.511
+ },
+ {
+  "word": "tanks",
+  "start": 13.551,
+  "end": 13.788
+ },
+ {
+  "word": "in",
+  "start": 13.828,
+  "end": 13.947
+ },
+ {
+  "word": "the",
+  "start": 13.987,
+  "end": 14.145
+ },
+ {
+  "word": "pontoons",
+  "start": 14.185,
+  "end": 14.541
+ },
+ {
+  "word": "kept",
+  "start": 14.581,
+  "end": 14.779
+ },
+ {
+  "word": "the",
+  "start": 14.819,
+  "end": 14.977
+ },
+ {
+  "word": "giant",
+  "start": 15.017,
+  "end": 15.254
+ },
+ {
+  "word": "level.",
+  "start": 15.294,
+  "end": 15.571
+ },
+ {
+  "word": "On",
+  "start": 15.571,
+  "end": 15.688
+ },
+ {
+  "word": "Valentine's",
+  "start": 15.728,
+  "end": 16.197
+ },
+ {
+  "word": "Day,",
+  "start": 16.237,
+  "end": 16.432
+ },
+ {
+  "word": "an",
+  "start": 16.472,
+  "end": 16.589
+ },
+ {
+  "word": "Atlantic",
+  "start": 16.629,
+  "end": 16.98
+ },
+ {
+  "word": "storm",
+  "start": 17.02,
+  "end": 17.254
+ },
+ {
+  "word": "brought",
+  "start": 17.294,
+  "end": 17.607
+ },
+ {
+  "word": "hundred-knot",
+  "start": 17.647,
+  "end": 18.154
+ },
+ {
+  "word": "winds",
+  "start": 18.194,
+  "end": 18.428
+ },
+ {
+  "word": "and",
+  "start": 18.468,
+  "end": 18.624
+ },
+ {
+  "word": "waves",
+  "start": 18.664,
+  "end": 18.898
+ },
+ {
+  "word": "up",
+  "start": 18.938,
+  "end": 19.055
+ },
+ {
+  "word": "to",
+  "start": 19.095,
+  "end": 19.212
+ },
+ {
+  "word": "sixty-five",
+  "start": 19.252,
+  "end": 19.682
+ },
+ {
+  "word": "feet",
+  "start": 19.722,
+  "end": 19.917
+ },
+ {
+  "word": "high.",
+  "start": 19.957,
+  "end": 20.191
+ },
+ {
+  "word": "Then",
+  "start": 20.191,
+  "end": 20.368
+ },
+ {
+  "word": "one",
+  "start": 20.408,
+  "end": 20.55
+ },
+ {
+  "word": "wave",
+  "start": 20.59,
+  "end": 20.767
+ },
+ {
+  "word": "smashed",
+  "start": 20.807,
+  "end": 21.091
+ },
+ {
+  "word": "a",
+  "start": 21.131,
+  "end": 21.201
+ },
+ {
+  "word": "porthole",
+  "start": 21.241,
+  "end": 21.56
+ },
+ {
+  "word": "in",
+  "start": 21.6,
+  "end": 21.707
+ },
+ {
+  "word": "the",
+  "start": 21.747,
+  "end": 21.889
+ },
+ {
+  "word": "ballast",
+  "start": 21.929,
+  "end": 22.212
+ },
+ {
+  "word": "control",
+  "start": 22.252,
+  "end": 22.536
+ },
+ {
+  "word": "room,",
+  "start": 22.576,
+  "end": 22.788
+ },
+ {
+  "word": "only",
+  "start": 22.828,
+  "end": 23.005
+ },
+ {
+  "word": "twenty-eight",
+  "start": 23.045,
+  "end": 23.506
+ },
+ {
+  "word": "feet",
+  "start": 23.546,
+  "end": 23.723
+ },
+ {
+  "word": "above",
+  "start": 23.763,
+  "end": 23.976
+ },
+ {
+  "word": "the",
+  "start": 24.016,
+  "end": 24.158
+ },
+ {
+  "word": "water.",
+  "start": 24.198,
+  "end": 24.446
+ },
+ {
+  "word": "Seawater",
+  "start": 24.446,
+  "end": 24.818
+ },
+ {
+  "word": "soaked",
+  "start": 24.858,
+  "end": 25.147
+ },
+ {
+  "word": "the",
+  "start": 25.187,
+  "end": 25.353
+ },
+ {
+  "word": "control",
+  "start": 25.393,
+  "end": 25.723
+ },
+ {
+  "word": "panel,",
+  "start": 25.763,
+  "end": 26.053
+ },
+ {
+  "word": "and",
+  "start": 26.093,
+  "end": 26.258
+ },
+ {
+  "word": "its",
+  "start": 26.298,
+  "end": 26.464
+ },
+ {
+  "word": "valves",
+  "start": 26.504,
+  "end": 26.793
+ },
+ {
+  "word": "began",
+  "start": 26.833,
+  "end": 27.081
+ },
+ {
+  "word": "opening",
+  "start": 27.121,
+  "end": 27.452
+ },
+ {
+  "word": "and",
+  "start": 27.492,
+  "end": 27.657
+ },
+ {
+  "word": "closing",
+  "start": 27.697,
+  "end": 28.028
+ },
+ {
+  "word": "by",
+  "start": 28.068,
+  "end": 28.192
+ },
+ {
+  "word": "themselves.",
+  "start": 28.232,
+  "end": 28.729
+ },
+ {
+  "word": "Water",
+  "start": 28.729,
+  "end": 28.955
+ },
+ {
+  "word": "flooded",
+  "start": 28.995,
+  "end": 29.296
+ },
+ {
+  "word": "the",
+  "start": 29.336,
+  "end": 29.487
+ },
+ {
+  "word": "front,",
+  "start": 29.527,
+  "end": 29.791
+ },
+ {
+  "word": "pulling",
+  "start": 29.831,
+  "end": 30.133
+ },
+ {
+  "word": "the",
+  "start": 30.173,
+  "end": 30.324
+ },
+ {
+  "word": "rig",
+  "start": 30.364,
+  "end": 30.514
+ },
+ {
+  "word": "into",
+  "start": 30.554,
+  "end": 30.743
+ },
+ {
+  "word": "a",
+  "start": 30.783,
+  "end": 30.858
+ },
+ {
+  "word": "list",
+  "start": 30.898,
+  "end": 31.087
+ },
+ {
+  "word": "its",
+  "start": 31.127,
+  "end": 31.278
+ },
+ {
+  "word": "pumps",
+  "start": 31.318,
+  "end": 31.544
+ },
+ {
+  "word": "could",
+  "start": 31.584,
+  "end": 31.81
+ },
+ {
+  "word": "no",
+  "start": 31.85,
+  "end": 31.963
+ },
+ {
+  "word": "longer",
+  "start": 32.003,
+  "end": 32.267
+ },
+ {
+  "word": "correct.",
+  "start": 32.307,
+  "end": 32.646
+ },
+ {
+  "word": "After",
+  "start": 32.646,
+  "end": 32.898
+ },
+ {
+  "word": "midnight,",
+  "start": 32.938,
+  "end": 33.358
+ },
+ {
+  "word": "the",
+  "start": 33.398,
+  "end": 33.566
+ },
+ {
+  "word": "crew",
+  "start": 33.606,
+  "end": 33.816
+ },
+ {
+  "word": "went",
+  "start": 33.856,
+  "end": 34.065
+ },
+ {
+  "word": "to",
+  "start": 34.105,
+  "end": 34.231
+ },
+ {
+  "word": "the",
+  "start": 34.271,
+  "end": 34.439
+ },
+ {
+  "word": "lifeboats,",
+  "start": 34.479,
+  "end": 34.941
+ },
+ {
+  "word": "but",
+  "start": 34.981,
+  "end": 35.149
+ },
+ {
+  "word": "freezing",
+  "start": 35.189,
+  "end": 35.566
+ },
+ {
+  "word": "seas",
+  "start": 35.606,
+  "end": 35.816
+ },
+ {
+  "word": "defeated",
+  "start": 35.856,
+  "end": 36.234
+ },
+ {
+  "word": "rescue,",
+  "start": 36.274,
+  "end": 36.61
+ },
+ {
+  "word": "and",
+  "start": 36.65,
+  "end": 36.818
+ },
+ {
+  "word": "the",
+  "start": 36.858,
+  "end": 37.025
+ },
+ {
+  "word": "rig",
+  "start": 37.065,
+  "end": 37.233
+ },
+ {
+  "word": "capsized",
+  "start": 37.273,
+  "end": 37.651
+ },
+ {
+  "word": "before",
+  "start": 37.691,
+  "end": 37.985
+ },
+ {
+  "word": "dawn.",
+  "start": 38.025,
+  "end": 38.277
+ },
+ {
+  "word": "Luckily,",
+  "start": 38.277,
+  "end": 38.708
+ },
+ {
+  "word": "ballast",
+  "start": 38.748,
+  "end": 39.132
+ },
+ {
+  "word": "water",
+  "start": 39.172,
+  "end": 39.459
+ },
+ {
+  "word": "can",
+  "start": 39.499,
+  "end": 39.691
+ },
+ {
+  "word": "steady",
+  "start": 39.731,
+  "end": 40.067
+ },
+ {
+  "word": "a",
+  "start": 40.107,
+  "end": 40.202
+ },
+ {
+  "word": "rig.",
+  "start": 40.242,
+  "end": 40.482
+ },
+ {
+  "word": "Unluckily,",
+  "start": 40.482,
+  "end": 40.947
+ },
+ {
+  "word": "when",
+  "start": 40.987,
+  "end": 41.198
+ },
+ {
+  "word": "its",
+  "start": 41.238,
+  "end": 41.407
+ },
+ {
+  "word": "controls",
+  "start": 41.447,
+  "end": 41.827
+ },
+ {
+  "word": "fail,",
+  "start": 41.867,
+  "end": 42.121
+ },
+ {
+  "word": "that",
+  "start": 42.161,
+  "end": 42.372
+ },
+ {
+  "word": "same",
+  "start": 42.412,
+  "end": 42.623
+ },
+ {
+  "word": "water",
+  "start": 42.663,
+  "end": 42.916
+ },
+ {
+  "word": "pulls",
+  "start": 42.956,
+  "end": 43.21
+ },
+ {
+  "word": "it",
+  "start": 43.25,
+  "end": 43.377
+ },
+ {
+  "word": "over.",
+  "start": 43.417,
+  "end": 43.67
+ },
+ {
+  "word": "It",
+  "start": 43.67,
+  "end": 43.833
+ },
+ {
+  "word": "is",
+  "start": 43.873,
+  "end": 44.035
+ },
+ {
+  "word": "like",
+  "start": 44.075,
+  "end": 44.346
+ },
+ {
+  "word": "a",
+  "start": 44.386,
+  "end": 44.494
+ },
+ {
+  "word": "bathtub",
+  "start": 44.534,
+  "end": 44.967
+ },
+ {
+  "word": "toy",
+  "start": 45.007,
+  "end": 45.224
+ },
+ {
+  "word": "on",
+  "start": 45.264,
+  "end": 45.426
+ },
+ {
+  "word": "two",
+  "start": 45.466,
+  "end": 45.683
+ },
+ {
+  "word": "floats.",
+  "start": 45.723,
+  "end": 46.156
+ },
+ {
+  "word": "Fill",
+  "start": 46.156,
+  "end": 46.365
+ },
+ {
+  "word": "one",
+  "start": 46.405,
+  "end": 46.573
+ },
+ {
+  "word": "float,",
+  "start": 46.613,
+  "end": 46.906
+ },
+ {
+  "word": "and",
+  "start": 46.946,
+  "end": 47.113
+ },
+ {
+  "word": "the",
+  "start": 47.153,
+  "end": 47.32
+ },
+ {
+  "word": "whole",
+  "start": 47.36,
+  "end": 47.611
+ },
+ {
+  "word": "toy",
+  "start": 47.651,
+  "end": 47.819
+ },
+ {
+  "word": "rolls",
+  "start": 47.859,
+  "end": 48.11
+ },
+ {
+  "word": "toward",
+  "start": 48.15,
+  "end": 48.443
+ },
+ {
+  "word": "the",
+  "start": 48.483,
+  "end": 48.65
+ },
+ {
+  "word": "heavy",
+  "start": 48.69,
+  "end": 48.941
+ },
+ {
+  "word": "side.",
+  "start": 48.981,
+  "end": 49.232
+ },
+ {
+  "word": "A",
+  "start": 49.232,
+  "end": 49.307
+ },
+ {
+  "word": "Royal",
+  "start": 49.347,
+  "end": 49.572
+ },
+ {
+  "word": "Commission",
+  "start": 49.612,
+  "end": 50.024
+ },
+ {
+  "word": "found",
+  "start": 50.064,
+  "end": 50.288
+ },
+ {
+  "word": "weak",
+  "start": 50.328,
+  "end": 50.516
+ },
+ {
+  "word": "training,",
+  "start": 50.556,
+  "end": 50.93
+ },
+ {
+  "word": "safety",
+  "start": 50.97,
+  "end": 51.232
+ },
+ {
+  "word": "equipment",
+  "start": 51.272,
+  "end": 51.647
+ },
+ {
+  "word": "and",
+  "start": 51.687,
+  "end": 51.837
+ },
+ {
+  "word": "regulation,",
+  "start": 51.877,
+  "end": 52.326
+ },
+ {
+  "word": "so",
+  "start": 52.366,
+  "end": 52.478
+ },
+ {
+  "word": "Canada",
+  "start": 52.518,
+  "end": 52.781
+ },
+ {
+  "word": "brought",
+  "start": 52.821,
+  "end": 53.12
+ },
+ {
+  "word": "in",
+  "start": 53.16,
+  "end": 53.273
+ },
+ {
+  "word": "stronger",
+  "start": 53.313,
+  "end": 53.65
+ },
+ {
+  "word": "offshore",
+  "start": 53.69,
+  "end": 54.027
+ },
+ {
+  "word": "rules.",
+  "start": 54.067,
+  "end": 54.329
+ },
+ {
+  "word": "In",
+  "start": 54.329,
+  "end": 54.458
+ },
+ {
+  "word": "Saint",
+  "start": 54.498,
+  "end": 54.756
+ },
+ {
+  "word": "John's,",
+  "start": 54.796,
+  "end": 55.139
+ },
+ {
+  "word": "a",
+  "start": 55.179,
+  "end": 55.265
+ },
+ {
+  "word": "memorial",
+  "start": 55.305,
+  "end": 55.692
+ },
+ {
+  "word": "names",
+  "start": 55.732,
+  "end": 55.99
+ },
+ {
+  "word": "the",
+  "start": 56.03,
+  "end": 56.202
+ },
+ {
+  "word": "eighty-four,",
+  "start": 56.242,
+  "end": 56.8
+ },
+ {
+  "word": "reminding",
+  "start": 56.84,
+  "end": 57.27
+ },
+ {
+  "word": "us",
+  "start": 57.31,
+  "end": 57.439
+ },
+ {
+  "word": "that",
+  "start": 57.479,
+  "end": 57.694
+ },
+ {
+  "word": "one",
+  "start": 57.734,
+  "end": 57.906
+ },
+ {
+  "word": "small",
+  "start": 57.946,
+  "end": 58.203
+ },
+ {
+  "word": "window",
+  "start": 58.243,
+  "end": 58.544
+ },
+ {
+  "word": "must",
+  "start": 58.584,
+  "end": 58.799
+ },
+ {
+  "word": "never",
+  "start": 58.839,
+  "end": 59.097
+ },
+ {
+  "word": "hold",
+  "start": 59.137,
+  "end": 59.352
+ },
+ {
+  "word": "up",
+  "start": 59.392,
+  "end": 59.52
+ },
+ {
+  "word": "a",
+  "start": 59.56,
+  "end": 59.646
+ },
+ {
+  "word": "giant.",
+  "start": 59.686,
+  "end": 59.987
+ }
+]

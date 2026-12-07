@@ -1,0 +1,61 @@
+{
+ "duration_s": 59.987,
+ "flash": [
+  150,
+  154
+ ],
+ "fps": 30,
+ "note": "1 hook rig storm wave lifebuoy, 2 Grand Banks rig crew deck, 3 columns pontoons ballast, 4 storm wave smashes porthole kick, 5 control panel valves list, 6 lifeboats empty capsize no people golden, 7 luckily/unluckily rig tilts golden, 8 bathtub toy analogy, 9 Royal Commission St Johns houses, 10 memorial pillars wreath golden",
+ "shots": [
+  {
+   "id": 1,
+   "a": 0,
+   "b": 150
+  },
+  {
+   "id": 2,
+   "a": 150,
+   "b": 327
+  },
+  {
+   "id": 3,
+   "a": 327,
+   "b": 467
+  },
+  {
+   "id": 4,
+   "a": 467,
+   "b": 733
+  },
+  {
+   "id": 5,
+   "a": 733,
+   "b": 980
+  },
+  {
+   "id": 6,
+   "a": 980,
+   "b": 1148
+  },
+  {
+   "id": 7,
+   "a": 1148,
+   "b": 1310
+  },
+  {
+   "id": 8,
+   "a": 1310,
+   "b": 1477
+  },
+  {
+   "id": 9,
+   "a": 1477,
+   "b": 1630
+  },
+  {
+   "id": 10,
+   "a": 1630,
+   "b": 1800
+  }
+ ]
+}

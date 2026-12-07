@@ -1,0 +1,105 @@
+{
+ "full_duration": 59.987167,
+ "sentence_sum_raw": 63.316500999999995,
+ "scale": 0.9474175934011263,
+ "sentences": [
+  {
+   "sentence": "One broken porthole helped sink the world's largest drilling rig, and all eighty-four aboard were lost.",
+   "start": 0.0,
+   "end": 5.013,
+   "duration": 5.013,
+   "words": 16
+  },
+  {
+   "sentence": "In February nineteen eighty-two, Ocean Ranger stood on two pontoons in the Grand Banks, far east of Saint John's, Newfoundland.",
+   "start": 5.013,
+   "end": 10.896,
+   "duration": 5.883,
+   "words": 20
+  },
+  {
+   "sentence": "Eight columns held its deck above the sea, while ballast tanks in the pontoons kept the giant level.",
+   "start": 10.896,
+   "end": 15.571,
+   "duration": 4.676,
+   "words": 18
+  },
+  {
+   "sentence": "On Valentine's Day, an Atlantic storm brought hundred-knot winds and waves up to sixty-five feet high.",
+   "start": 15.571,
+   "end": 20.191,
+   "duration": 4.62,
+   "words": 16
+  },
+  {
+   "sentence": "Then one wave smashed a porthole in the ballast control room, only twenty-eight feet above the water.",
+   "start": 20.191,
+   "end": 24.446,
+   "duration": 4.255,
+   "words": 17
+  },
+  {
+   "sentence": "Seawater soaked the control panel, and its valves began opening and closing by themselves.",
+   "start": 24.446,
+   "end": 28.729,
+   "duration": 4.283,
+   "words": 14
+  },
+  {
+   "sentence": "Water flooded the front, pulling the rig into a list its pumps could no longer correct.",
+   "start": 28.729,
+   "end": 32.646,
+   "duration": 3.918,
+   "words": 16
+  },
+  {
+   "sentence": "After midnight, the crew went to the lifeboats, but freezing seas defeated rescue, and the rig capsized before dawn.",
+   "start": 32.646,
+   "end": 38.277,
+   "duration": 5.63,
+   "words": 19
+  },
+  {
+   "sentence": "Luckily, ballast water can steady a rig.",
+   "start": 38.277,
+   "end": 40.482,
+   "duration": 2.206,
+   "words": 7
+  },
+  {
+   "sentence": "Unluckily, when its controls fail, that same water pulls it over.",
+   "start": 40.482,
+   "end": 43.67,
+   "duration": 3.188,
+   "words": 11
+  },
+  {
+   "sentence": "It is like a bathtub toy on two floats.",
+   "start": 43.67,
+   "end": 46.156,
+   "duration": 2.486,
+   "words": 9
+  },
+  {
+   "sentence": "Fill one float, and the whole toy rolls toward the heavy side.",
+   "start": 46.156,
+   "end": 49.232,
+   "duration": 3.076,
+   "words": 12
+  },
+  {
+   "sentence": "A Royal Commission found weak training, safety equipment and regulation, so Canada brought in stronger offshore rules.",
+   "start": 49.232,
+   "end": 54.329,
+   "duration": 5.097,
+   "words": 17
+  },
+  {
+   "sentence": "In Saint John's, a memorial names the eighty-four, reminding us that one small window must never hold up a giant.",
+   "start": 54.329,
+   "end": 59.987,
+   "duration": 5.658,
+   "words": 20
+  }
+ ]
+}
