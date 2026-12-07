@@ -1,0 +1,119 @@
+name: Render Ocean Ranger (2K)
+on:
+  workflow_dispatch:
+jobs:
+  render:
+    name: range ${{ matrix.name }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        include:
+          - { name: "00", start: "0", end: "89", range: "0-89" }
+          - { name: "01", start: "90", end: "179", range: "90-179" }
+          - { name: "02", start: "180", end: "269", range: "180-269" }
+          - { name: "03", start: "270", end: "359", range: "270-359" }
+          - { name: "04", start: "360", end: "449", range: "360-449" }
+          - { name: "05", start: "450", end: "539", range: "450-539" }
+          - { name: "06", start: "540", end: "629", range: "540-629" }
+          - { name: "07", start: "630", end: "719", range: "630-719" }
+          - { name: "08", start: "720", end: "809", range: "720-809" }
+          - { name: "09", start: "810", end: "899", range: "810-899" }
+          - { name: "10", start: "900", end: "989", range: "900-989" }
+          - { name: "11", start: "990", end: "1079", range: "990-1079" }
+          - { name: "12", start: "1080", end: "1169", range: "1080-1169" }
+          - { name: "13", start: "1170", end: "1259", range: "1170-1259" }
+          - { name: "14", start: "1260", end: "1349", range: "1260-1349" }
+          - { name: "15", start: "1350", end: "1439", range: "1350-1439" }
+          - { name: "16", start: "1440", end: "1529", range: "1440-1529" }
+          - { name: "17", start: "1530", end: "1619", range: "1530-1619" }
+          - { name: "18", start: "1620", end: "1709", range: "1620-1709" }
+          - { name: "19", start: "1710", end: "1799", range: "1710-1799" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: npm
+          cache-dependency-path: remotion/package-lock.json
+      - name: Install dependencies
+        working-directory: remotion
+        run: npm ci
+      - name: Install Chrome Headless Shell
+        working-directory: remotion
+        run: |
+          npx remotion browser ensure
+          BIN=$(find ~/.cache/remotion -name chrome-headless-shell -type f 2>/dev/null | head -1 || true)
+          if [ -n "$BIN" ]; then echo "CHROME_BIN=$BIN" >> "$GITHUB_ENV"; echo "chrome: $BIN"; fi
+      - name: Render frames ${{ matrix.range }} (env mode)
+        working-directory: remotion
+        env:
+          CHUNK_START: ${{ matrix.start }}
+          CHUNK_END: ${{ matrix.end }}
+          SCALE: "1.3333"
+        run: node scripts/render-frames.mjs
+      - name: Upload frames backup
+        uses: actions/upload-artifact@v4
+        with:
+          name: frames-${{ matrix.name }}
+          path: remotion/out/frames/
+          retention-days: 7
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Encode range to mp4
+        working-directory: remotion
+        env:
+          START: ${{ matrix.start }}
+          END: ${{ matrix.end }}
+        run: |
+          # image2 demuxer: -framerate 30 BEFORE -i, frames are %05d.jpeg
+          COUNT=$((END - START + 1))
+          ffmpeg -y -v error -framerate 30 -start_number "$START" -i out/frames/%05d.jpeg -frames:v "$COUNT" -c:v libx264 -crf 16 -pix_fmt yuv420p "range-${{ matrix.name }}.mp4"
+          GOT=$(ffprobe -v error -count_frames -select_streams v:0 -show_entries stream=nb_read_frames -of default=noprint_wrappers=1:nokey=1 "range-${{ matrix.name }}.mp4" | tr -dc '0-9')
+          echo "range ${{ matrix.range }} encoded, frames=$GOT"
+          test "$GOT" = "$COUNT"
+      - name: Upload range mp4
+        uses: actions/upload-artifact@v4
+        with:
+          name: range-${{ matrix.name }}
+          path: remotion/range-${{ matrix.name }}.mp4
+          retention-days: 7
+  stitch:
+    name: stitch + mux + QA
+    needs: render
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: npm
+          cache-dependency-path: remotion/package-lock.json
+      - name: Check the audio mix exists
+        run: |
+          test -f audio/mix.wav || { echo "ERROR: audio/mix.wav not built yet"; exit 1; }
+      - name: Download all range mp4s
+        uses: actions/download-artifact@v4
+        with:
+          pattern: range-*
+          merge-multiple: true
+          path: ranges
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Concatenate, mux audio, QA
+        run: |
+          python3 -m pip install -q numpy pillow
+          ls "$PWD"/ranges/range-*.mp4 | sort | awk '{print "file '\''" $0 "'\''"}' > /tmp/concat.txt
+          ffmpeg -y -v error -f concat -safe 0 -i /tmp/concat.txt -c copy silent.mp4
+          ffmpeg -y -v error -i silent.mp4 -i audio/mix.wav -map 0:v:0 -map 1:a:0 -c:v copy -c:a aac -b:a 192k ocean-ranger-video.mp4
+          ffprobe -v error -count_frames -select_streams v:0 -show_entries stream=nb_read_frames,width,height,r_frame_rate -show_entries format=duration,size -of default=nw=1 ocean-ranger-video.mp4
+          python3 remotion/scripts/short_qa.py ocean-ranger-video.mp4 out/ocean-ranger/qa shots.json
+      - name: Upload final mp4
+        uses: actions/upload-artifact@v4
+        with:
+          name: ocean-ranger-final
+          path: ocean-ranger-video.mp4
+          retention-days: 7
